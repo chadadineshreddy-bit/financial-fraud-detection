@@ -1,0 +1,4 @@
+indicator_name,matching_transactions,actual_fraud_matches,precision_pct
+High-Value TRANSFER,253793,1910,0.7526
+High-Value CASH_OUT,43560,1893,4.3457
+Empties Origin Balance (old > 0 & new = 0),1520581,8012,0.5269

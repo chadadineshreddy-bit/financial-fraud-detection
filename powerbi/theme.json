@@ -1,0 +1,111 @@
+{
+  "name": "Financial Fraud Intelligence Dark Navy",
+  "dataColors": [
+    "#3B82F6",
+    "#EF4444",
+    "#14B8A6",
+    "#F59E0B",
+    "#8B5CF6",
+    "#EC4899",
+    "#06B6D4",
+    "#84CC16"
+  ],
+  "background": "#101827",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#3B82F6",
+  "good": "#14B8A6",
+  "neutral": "#AAB6C5",
+  "bad": "#EF4444",
+  "maximum": "#EF4444",
+  "center": "#3B82F6",
+  "minimum": "#14B8A6",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#1B2638" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#26344B" } },
+            "radius": 10
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": { "solid": { "color": "#AAB6C5" } },
+            "titleColor": { "solid": { "color": "#FFFFFF" } }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#AAB6C5" } },
+            "titleColor": { "solid": { "color": "#FFFFFF" } },
+            "gridlineColor": { "solid": { "color": "#26344B" } }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": { "solid": { "color": "#AAB6C5" } },
+            "titleColor": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#101827" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 24,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#AAB6C5" } },
+            "fontSize": 11,
+            "fontFamily": "Segoe UI"
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } }
+          }
+        ],
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#AAB6C5" } },
+            "background": { "solid": { "color": "#101827" } }
+          }
+        ]
+      }
+    }
+  }
+}

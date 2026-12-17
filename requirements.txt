@@ -1,0 +1,25 @@
+# Core Data Processing & Numerical Analysis
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Data Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# MySQL Database Connectivity & ORM
+mysql-connector-python>=8.3.0
+PyMySQL>=1.1.0
+SQLAlchemy>=2.0.0
+
+# Environment & Configuration Management
+python-dotenv>=1.0.0
+
+# Excel Export & Reconciliation
+openpyxl>=3.1.2
+
+# Interactive Notebooks
+jupyter>=1.0.0
+ipykernel>=6.29.0
+
+# Testing
+pytest>=8.0.0

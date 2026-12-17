@@ -1,0 +1,2 @@
+total_transactions,total_transaction_value,total_fraud_transactions,total_non_fraud_transactions,fraud_rate_pct,total_fraud_exposure,flagged_transactions,flagged_and_fraud_count
+6362620,1144392944759.77,8213,6354407,0.1291,12056415427.84,16,16

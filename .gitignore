@@ -1,0 +1,49 @@
+# Environment variables and local secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+
+# Raw and processed data files (keep folder structure and READMEs)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+!reports/sql_results/*.csv
+*.parquet
+*.zip
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & editor settings
+.vscode/
+.idea/
+
+# Logs, SQL dumps, & temporary files
+*.log
+*.tmp
+*.sql.bak
+*.dump
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

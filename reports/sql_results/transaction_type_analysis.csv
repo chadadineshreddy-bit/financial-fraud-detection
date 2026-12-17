@@ -1,0 +1,6 @@
+type,transaction_category,transaction_count,total_amount,average_amount,fraud_count,fraud_rate_pct,fraud_amount
+CASH_OUT,Cash Withdrawal,2237500,394412995224.49,176273.96,4116,0.1840,5989202243.83
+PAYMENT,Merchant Payment,2151495,28093371138.37,13057.60,0,0.0000,0.00
+CASH_IN,Cash Deposit,1399284,236367391912.46,168920.24,0,0.0000,0.00
+TRANSFER,Peer-to-Peer Transfer,532909,485291987263.17,910647.01,4097,0.7688,6067213184.01
+DEBIT,Account Debit,41432,227199221.28,5483.67,0,0.0000,0.00
