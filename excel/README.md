@@ -1,11 +1,11 @@
 # Excel Analytical Workbooks
 
-This folder is reserved for Microsoft Excel workbooks (`.xlsx`) used for financial reconciliation, pivot-table profiling, and threshold sensitivity analysis.
+This folder contains the verified Microsoft Excel workbook generated directly from the Phase 3 Python audit and Phase 6 MySQL analytical exports (`reports/sql_results/`).
 
-## Planned Excel Deliverables
-
-1. **SQL-to-Excel Reconciliation Workbook:** Cross-check transaction counts, total monetary sums, and simulated fraud totals against MySQL outputs.
-2. **KPI & Channel Risk Pivot Summary:** Pivot tables slicing transaction volume, exposure, and average transaction size by `type` and `isFraud`.
-3. **Alert Threshold Sensitivity Sheet:** Scenario table testing candidate amount thresholds against simulated fraud capture vs. operational alert volume.
-
-> **Integrity Rule:** All Excel tables will be populated exclusively from verified Phase 2/3 SQL and Python outputs—never fabricated figures.
+## Completed Deliverable
+- **[financial_fraud_analytics.xlsx](financial_fraud_analytics.xlsx)** — 5-sheet formatted analytical & reconciliation workbook (`openpyxl`):
+  1. `Executive_KPI_Summary` — All verified headline KPIs with dynamic Excel rate formulas (`Fraud Rate %`, `Fraud Value Share %`).
+  2. `Channel_Risk_Analysis` — Channel volume, value, average ticket, fraud count, fraud rate, and exposure across all 5 PaySim types with `SUM` total row.
+  3. `Investigation_Signals` — Matching transactions, actual fraud matches, computed false positives, and precision % for core triage rules.
+  4. `Daily_Trends` — 31-day simulation throughput, monetary volume, fraud counts, and exposure.
+  5. `Data_Quality_Audit` — Reconciled Python/MySQL cleaning and data quality metrics (`6,362,620` rows, `0` nulls, `0` duplicates).
