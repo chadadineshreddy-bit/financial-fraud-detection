@@ -281,5 +281,5 @@ See [reports/final_testing_report.md](reports/final_testing_report.md) for curre
 
 ## 17. Author & License
 
-- **Author:** Dinesh Reddy Chada *(add your LinkedIn and GitHub profile links before pushing)*
+- **Author:** Dinesh Reddy Chada ([GitHub](https://github.com/chadadineshreddy-bit))
 - **License:** [MIT License](LICENSE)
