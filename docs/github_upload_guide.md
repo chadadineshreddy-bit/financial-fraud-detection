@@ -2,13 +2,9 @@
 
 Follow these steps from inside the `financial-fraud-detection/` folder to publish your portfolio repository safely without leaking credentials or large CSV files.
 
-> **Important Note:** `financial-fraud-detection/` currently sits inside a parent folder (`pdfmaker/`) that has its own `.git` directory. Initialize a **separate** Git repository inside `financial-fraud-detection/` before pushing to your standalone GitHub portfolio repo.
-
----
-
 ## 1. Navigate & Initialize Git
 ```powershell
-cd "c:\Users\chada dinesh reddy\Desktop\pdfmaker\financial-fraud-detection"
+cd "c:\Users\chada dinesh reddy\Desktop\financial-fraud-detection"
 git init
 git branch -M main
 ```
